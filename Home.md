@@ -7,7 +7,7 @@ Welcome to the MemoryAllocation_assignment wiki!
 1)  Creating holes table where we define the address in memory of this hole and information about it(
     base_address, size, final_address).
    
-    PUBLIC FUNCTIONS:
+    
 
 
    **Allocate():** 
@@ -25,7 +25,7 @@ Welcome to the MemoryAllocation_assignment wiki!
  
   
    **Allocate():**
-   "Push_back() into he list the new process"
+   "Push_back() into the list the new process"
    
    **Deallocate():**
    "Search for the process by address and the delete it"
