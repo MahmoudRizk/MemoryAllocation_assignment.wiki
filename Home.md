@@ -21,8 +21,9 @@ Done until now:
 2) Creating Processes table where we define the address of the process in memory.
    
    PUBLIC FUNCTIONS:
-   Allocate():
+   
+   **Allocate():**
    "Push_back() into he list the new process"
    
-   Deallocate():
+   **Deallocate():**
    "Search for the process by address and the delete it"
