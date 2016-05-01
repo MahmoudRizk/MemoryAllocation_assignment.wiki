@@ -8,7 +8,7 @@ Welcome to the MemoryAllocation_assignment wiki!
     base_address, size, final_address).
    
     
-
+   PUBLIC FUNCTION:
 
    **Allocate():** 
    "Where a new entry is entered into the table then the table is automatically sorted and decide if it can 
